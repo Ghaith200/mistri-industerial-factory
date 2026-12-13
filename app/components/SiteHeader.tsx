@@ -91,6 +91,8 @@ export function SiteHeader() {
   }, []);
 
   useEffect(() => {
+    // Route changes close transient navigation state.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMobileOpen(false);
     setOpenDropdown(null);
   }, [pathname]);

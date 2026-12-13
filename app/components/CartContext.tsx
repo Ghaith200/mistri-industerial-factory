@@ -36,6 +36,8 @@ export function CartProvider({ children }: { children: ReactNode }) {
       if (saved) {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed)) {
+          // Persisted state is loaded after hydration to avoid a server/client mismatch.
+          // eslint-disable-next-line react-hooks/set-state-in-effect
           setItems(parsed);
         }
       }

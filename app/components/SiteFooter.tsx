@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
-import footerLogo from "@/app/assets/Images/footer-logo_d0bb34712a.svg";
+import logoLight from "@/app/assets/Images/logo-light_d8644dde7c.svg";
 import { BRAND } from "@/app/lib/seo";
 import { FOOTER_GALLERY, SERVICES } from "@/app/lib/mistri-data";
 
@@ -13,7 +13,7 @@ export function SiteFooter() {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <Link href="/" className="inline-block" aria-label="Mistri Home">
-              <Image src={footerLogo} alt="Mistri Engineering" width={145} height={35} className="h-8 w-auto" />
+              <Image src={logoLight} alt="Mistri Engineering" width={137} height={33} className="h-8 w-auto" />
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-neutral-400">
               Precision heavy civil, structural steel, and industrial infrastructure engineering since{" "}

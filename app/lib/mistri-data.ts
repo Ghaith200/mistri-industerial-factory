@@ -3,9 +3,6 @@ import type { StaticImageData } from "next/image";
 import banner01 from "@/app/assets/Images/01_f12d540bf7.jpg";
 import banner02 from "@/app/assets/Images/02_9c9c7b9e3f.jpg";
 import banner03 from "@/app/assets/Images/03_1dbf5d8ea4.jpg";
-import bannerA1 from "@/app/assets/Images/a1_af12ab8d1f.jpg";
-import bannerA2 from "@/app/assets/Images/a2_fd90a6feae.jpg";
-import bannerA3 from "@/app/assets/Images/a3_a04c33024b.jpg";
 import pageBannerImg from "@/app/assets/Images/page-banner_abd1a0f901.jpg";
 
 import aboutPhoto01 from "@/app/assets/Images/01_b4d099e319.jpg";
@@ -104,7 +101,7 @@ export const PARTNER_LOGOS = [
   { name: "Meridian Heavy", image: brand05 },
 ];
 
-export interface HeroSlide {
+interface HeroSlide {
   id: string;
   code: string;
   eyebrow: string;
@@ -163,9 +160,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   },
 ];
 
-export const SECONDARY_HERO_BANNERS = [bannerA1, bannerA2, bannerA3];
-
-export interface CompanyStat {
+interface CompanyStat {
   value: number;
   suffix: string;
   decimals?: number;
@@ -180,7 +175,7 @@ export const COMPANY_STATS: CompanyStat[] = [
   { value: 6986, suffix: "", label: "Specialists & Crew", note: "Template metric — replace with verified figure" },
 ];
 
-export interface ServiceItem {
+interface ServiceItem {
   slug: string;
   code: string;
   title: string;
@@ -336,7 +331,7 @@ export const SERVICES: ServiceItem[] = [
 
 export const SERVICE_GALLERY = [serviceSingle1, serviceSingle2, serviceSingle3];
 
-export interface ProjectItem {
+interface ProjectItem {
   slug: string;
   code: string;
   title: string;
@@ -487,7 +482,7 @@ export const PROJECTS: ProjectItem[] = [
   },
 ];
 
-export interface TeamMember {
+interface TeamMember {
   slug: string;
   name: string;
   role: string;
@@ -741,7 +736,7 @@ export const PRODUCTS: ProductItem[] = [
   },
 ];
 
-export interface TestimonialItem {
+interface TestimonialItem {
   id: string;
   quote: string;
   author: string;
@@ -784,7 +779,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
   },
 ];
 
-export interface BlogPost {
+interface BlogPost {
   slug: string;
   title: string;
   category: "Infrastructure" | "Engineering" | "Safety" | "Sustainability";
@@ -906,7 +901,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
 ];
 
-export interface FaqItem {
+interface FaqItem {
   id: string;
   category: "General" | "Engineering & Specs" | "Safety & Compliance" | "Procurement";
   question: string;
